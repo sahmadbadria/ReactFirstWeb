@@ -5,7 +5,10 @@ import {
   FEEDBACK_STATUS_STYLES,
 } from "./Style1";
 import { Navbar, Features, FeedBackCard } from "./Components1";
-
+// import PaymentMethodSection from "./Components1/PaymentMethodSection";
+import HeroSection from "./Components1/HeroSection";
+import StatsSection from "./Components1/StatusSection";
+import BusinessSection from "./Components1/BusinessSection";
 function App() {
   return (
     <div className="bg-primary w-full overflow-hidden">
@@ -24,6 +27,11 @@ function App() {
           <h2>This is your FeedBack Card</h2>
         </div>
         <FeedBackCard />
+        <div className="bg-primary w-full overflow-hidden"></div>
+        <HeroSection />
+        {/* <PaymentMethodSection /> */}
+        <StatsSection />
+        <BusinessSection />
       </div>
     </div>
   );

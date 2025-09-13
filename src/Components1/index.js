@@ -7,8 +7,9 @@ import CTA from "./CTA";
 import FeedBackCard from "./FeedBackCard";
 import Footer from "./Footer";
 import Navbar from "./Navbar";
-import Hero from "./Hero";
+import HeroSection from "./HeroSection";
 import Features from "./Features";
+
 // import Navbar1 from "../Components/Navbar1";
 
 export {
@@ -21,8 +22,9 @@ export {
   FeedBackCard,
   Footer,
   Navbar,
-  Hero,
+  HeroSection,
   Features,
+
   // Navbar1,
 };
 
@@ -48,3 +50,18 @@ export const feature_constants = [
   { id: 4, key: "multi_language", label: "Multi-Language" },
   { id: 5, key: "voice_assistant", label: "Voice Assistant" },
 ];
+
+// content.js
+// export const heroContent = {
+//   badge: {
+//     text: "20% DISCOUNT FOR 1 MONTH ACCOUNT",
+//   },
+//   heading: ["The Next", "Generation", "Payment Method."],
+//   button: {
+//     text: "Get Started",
+//   },
+//   description:
+//     "Our team of experts uses a methodology to identify the credit cards most likely to fit your needs. We examine annual percentage rates, annual fees.",
+
+//   // 👇 new single image instead of cards
+// };
